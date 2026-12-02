@@ -1,4 +1,4 @@
-<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="zca/33|/qa7M@ULPerMU" x="266" y="5"><statement name="HANDLER"><block type="device_show_leds" id="pq8XCODdK5X}#pnz#*+v"><field name="LEDS">`
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="zca/33|/qa7M@ULPerMU" x="0" y="0"><statement name="HANDLER"><block type="device_show_leds" id="pq8XCODdK5X}#pnz#*+v"><field name="LEDS">`
         # . . . . 
         . . . . . 
         . . . . . 
@@ -10,7 +10,7 @@
         . . . . . 
         . . . . . 
         . . . . .
-        `</field></block></next></block></statement></block><block type="device_forever" id="$=?m9@iL0+nh,mQB2X3W" x="543" y="25"><statement name="HANDLER"><block type="device_show_leds" id="cm?/K@ckn?q-yaK(Rlm|"><field name="LEDS">`
+        `</field></block></next></block></statement></block><block type="device_forever" id="$=?m9@iL0+nh,mQB2X3W" x="277" y="20"><statement name="HANDLER"><block type="device_show_leds" id="cm?/K@ckn?q-yaK(Rlm|"><field name="LEDS">`
         # . . . . 
         # . . . . 
         # . . . . 
